@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bog'lanish — Zilola</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">ZILOLA<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html" class="nav-link">Asosiy</a>
+            <a href="aboutme.html" class="nav-link">Men haqimda</a>
+            <a href="Creations.html" class="nav-link">Ijodlarim</a>
+            <a href="Contact.html" class="nav-link active">Bog'lanish</a>
+        </nav>
+        <a href="index.html" class="nav-cta">Bosh menyu</a>
+    </header>
+
+    <section class="page-section">
+        <div class="container contact-grid">
+            <div class="contact-paper">
+                <div class="tape top-right"></div>
+                <div class="tape bottom-left"></div>
+                <img src="media/s7-removebg-preview.png" class="sticker-meme floating" alt="">
+
+                <h2>Men bilan bog'laning!</h2>
+                <p class="contact-sub">Yangi loyiha yoki hamkorlik uchun istalgan vaqtda yozishingiz mumkin.</p>
+
+                <div class="contact-list">
+                    <div class="contact-item">
+                        <div>
+                            <small>Email</small>
+                            <a href="mailto:zilolamatkarimova1025@gmail.com">zilolamatkarimova1025@gmail.com</a>
+                        </div>
+                        <button class="copy-btn" onclick="copyText('zilolamatkarimova1025@gmail.com', this)">Nusxalash</button>
+                    </div>
+
+                    <div class="contact-item">
+                        <div>
+                            <small>Tel raqam</small>
+                            <a href="tel:+998944991025">+998 94 499 10 25</a>
+                        </div>
+                        <button class="copy-btn" onclick="copyText('+998944991025', this)">Nusxalash</button>
+                    </div>
+
+                    <div class="contact-item">
+                        <div>
+                            <small>Telegram</small>
+                            <a href="https://t.me" target="_blank">@matkarimova_zilola</a>
+                        </div>
+                        <a href="https://t.me" target="_blank" class="copy-btn">Yozish ↗</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <div>
+                            <small>Manzil</small>
+                            <span>Xiva Shahar, Bo'yoqchilar ko'chasi 57</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <h3>Tezkor xabar qoldirish</h3>
+                <div class="input-group">
+                    <label>Ismingiz</label>
+                    <input type="text" id="senderName" placeholder="Ismingizni kiriting" required>
+                </div>
+                <div class="input-group">
+                    <label>Email yoki Telegramingiz</label>
+                    <input type="text" id="senderContact" placeholder="@username yoki email" required>
+                </div>
+                <div class="input-group">
+                    <label>Xabaringiz</label>
+                    <textarea id="senderMessage" rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">Xabarni yuborish ✨</button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ijodlarim — Zilola</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">ZILOLA<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html" class="nav-link">Asosiy</a>
+            <a href="aboutme.html" class="nav-link">Men haqimda</a>
+            <a href="Creations.html" class="nav-link active">Ijodlarim</a>
+            <a href="Contact.html" class="nav-link">Bog'lanish</a>
+        </nav>
+        <a href="Contact.html" class="nav-cta">Bog'lanish</a>
+    </header>
+
+    <section class="page-section">
+        <div class="container">
+            <div class="section-header">
+                <img src="media/s10-removebg-preview.png" class="sticker-heart floating" alt="">
+                <img src="media/s4-removebg-preview.png" class="sticker-right floating-reverse" alt="">
+                <span class="section-tag">Mening ishlarim</span>
+                <h2>Loyihalarim!</h2>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Barchasi (10)</button>
+                    <button class="filter-btn" data-filter="web">Veb-saytlar</button>
+                    <button class="filter-btn" data-filter="design">Dizayn & Art</button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+    </section>
+
+    <div class="modal-backdrop" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal">✕</button>
+            <span class="modal-badge" id="modalCategory">Veb-sayt</span>
+            <h3 id="modalTitle">Loyiha nomi</h3>
+            <p id="modalDesc">Loyiha tavsifi</p>
+            <div class="modal-tech" id="modalTech"></div>
+            <a href="#" target="_blank" class="btn-primary" id="modalLink">Loyihani ochish ↗</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
